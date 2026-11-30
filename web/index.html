@@ -795,7 +795,7 @@ function renderChange() {
   if (!c || c.from == null) { box.appendChild(h("p", "sub", "첫 추정. 다음 지표 발표부터 변동 요인 표시")); return; }
   const nNew = U(t.nowcast), nOld = U(c.from), d = nNew - nOld;
   const fx = Math.abs(t.nowcast - c.from) > 1e-6 ? d / (t.nowcast - c.from) : scaleFor(t.nowcast);
-  box.appendChild(h("p", "sub", `${kst(c.at, { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })} 갱신 · ${c.new_data.length ? "새로 반영: " + c.new_data.join(", ") : "지표 수정·보간 변화"}`));
+  box.appendChild(h("p", "sub", `${kst(c.at, { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })} 갱신 · ${c.new_data.length ? "새로 반영: " + c.new_data.join(", ") : "지표 수정·보간 변화 (미발표 달은 환율·가격 추세로 채워 매일 재계산)"}`));
   const head = h("div"); head.appendChild(h("span", "chg-v", `${fmt(nOld, UD())} → ${fmt(nNew, UD())}%`));
   head.appendChild(h("span", "sub", `  (${fmt(d, UD())}%p)`)); box.appendChild(head);
   const cb = h("div", "chart"); box.appendChild(cb);
@@ -1703,7 +1703,7 @@ function renderEvo() {
       if (prevP) { const dv = p[k] - prevP[k]; td.appendChild(h("span", "d", Math.abs(dv) < 0.005 ? "–" : (dv > 0 ? "▲" : "▼") + Math.abs(dv).toFixed(2))); }
       tr.appendChild(td);
     });
-    tr.appendChild(h("td", "", p.new.length ? p.new.join(", ") : (prevP ? "모형·보간 변화" : "첫 추정")));
+    tr.appendChild(h("td", "", p.new.length ? p.new.join(", ") : (prevP ? "모형·보간 변화 (미발표 달은 환율·가격 추세로 채워 매일 재계산)" : "첫 추정")));
     t.appendChild(tr);
   });
   box.appendChild(t);
@@ -1731,7 +1731,7 @@ function openChange(pts, i) {
   if (!pp) { b.appendChild(h("p", "note", "첫 추정. 비교 대상 없음")); dlg.showModal(); return; }
   b.appendChild(h("h4", "", "새로 반영된 자료"));
   const tags = h("div", "tags");
-  (p.new.length ? p.new : ["신규 발표 없음 → 모형·보간 변화"]).forEach(t => tags.appendChild(h("span", "", t)));
+  (p.new.length ? p.new : ["신규 발표 없음 → 모형·보간 변화 (미발표 달은 환율·가격 추세로 채워 매일 재계산)"]).forEach(t => tags.appendChild(h("span", "", t)));
   b.appendChild(tags);
   if (!D) {
     b.appendChild(h("p", "note", "요인 분해 기록 없음(분해 기능 도입 전 갱신). 이후 갱신부터 항목별 표시"));
