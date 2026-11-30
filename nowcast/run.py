@@ -678,6 +678,15 @@ def main(fetcher=None, now: datetime | None = None, out_dir: Path | None = None)
     (data_dir / "alerts.json").write_text(json.dumps(alerts, ensure_ascii=False, indent=1))
     for a in alerts:
         print(f"::warning::미수집 — {a['name']} {a['ref']} ({a['date']} 발표{' 예상' if a['est'] else ''}, {a['days']}일 경과)")
+    # 발표 당일(유예 0일) 미반영 → 로그에 남겨 다음 예약 실행(30분 간격)에서 재수집되는지 추적
+    if rel_path.exists() and have:
+        try:
+            same_day = releases.overdue(yaml.safe_load(rel_path.read_text()), now, have, grace_days=0)
+            for a in same_day:
+                if a["days"] == 0:
+                    print(f"::notice::발표 당일 아직 미반영 — {a['name']} {a['ref']} ({a['date']}) · 다음 예약 실행에서 재확인")
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::발표 당일 점검 생략 — {type(e).__name__} {e}")
 
     g = gdp.dropna()
     payload = {
