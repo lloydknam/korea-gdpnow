@@ -60,7 +60,7 @@ date,item,avg,src
 2026-07-01,ddr4_8g_contract,24.00,siliconanalysts
 2026-08-01,ddr4_8g_contract,25.00,siliconanalysts
 2026-09-01,ddr4_8g_contract,26,trendforce
-2026-10-01,ddr4_8g_contract,27.50,siliconanalysts
+2026-10-01,ddr4_8g_contract,27.5,trendforce
 2022-12-01,ddr4_8g_spot,2.00,siliconanalysts
 2023-06-01,ddr4_8g_spot,1.50,siliconanalysts
 2025-02-01,ddr4_8g_spot,1.45,siliconanalysts
@@ -68,7 +68,7 @@ date,item,avg,src
 2026-08-01,ddr4_8g_spot,44.37,siliconanalysts
 2026-09-01,ddr4_8g_spot,46.32,siliconanalysts
 2026-10-01,ddr4_8g_spot,46.86,siliconanalysts
-2025-11-01,ddr5_16g_spot,10.35,derived-memoryindex-yoy
-2026-08-01,ddr5_16g_spot,52.74,derived-memorypricechart-90d
 2025-10-01,ddr5_16g_contract,8.7,teamgroup-fortune
 2026-09-01,ddr5_16g_contract,48,teamgroup-fortune
+2025-11-01,ddr5_16g_spot,10.35,derived-memoryindex-yoy
+2026-08-01,ddr5_16g_spot,52.74,derived-memorypricechart-90d
