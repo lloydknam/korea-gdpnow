@@ -50,7 +50,9 @@ html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
   font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%;
   padding:max(20px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom))}
-main{max-width:640px;margin:0 auto}
+main{max-width:640px;margin:0 auto;min-width:0}
+html,body{max-width:100%;overflow-x:hidden}
+@media (max-width:480px){.h-pcrow{flex-wrap:wrap;row-gap:6px}.h-v{white-space:normal}}
 .badge{display:inline-block;background:var(--badge);color:#fff;font-weight:800;font-size:15px;letter-spacing:.02em;padding:5px 14px;margin:0 0 10px}
 h1{font-size:32px;font-weight:800;letter-spacing:-.035em;line-height:1.1;margin:0}
 h1{display:flex;align-items:center;gap:10px}
