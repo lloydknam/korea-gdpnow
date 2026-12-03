@@ -742,5 +742,53 @@
     "est": true
    }
   ]
+ },
+ "2026-12-03T12:02+09:00": {
+  "at": "2026-12-03T12:02+09:00",
+  "real_from": 3.779,
+  "real_to": 3.779,
+  "nom_from": 24.421,
+  "nom_to": 24.413,
+  "new": [
+   "소비자물가"
+  ],
+  "items": [
+   {
+    "key": "d_px",
+    "label": "수출물가(원화)",
+    "real": 0.0,
+    "nom": -0.003
+   },
+   {
+    "key": "_dmodel",
+    "label": "디플레이터 식 재추정",
+    "real": 0.0,
+    "nom": -0.003
+   },
+   {
+    "key": "interp",
+    "label": "기타(보간·연쇄 근사)",
+    "real": -0.0,
+    "nom": -0.002
+   }
+  ],
+  "quarters": [
+   {
+    "q": "2026Q3",
+    "real_from": 1.0,
+    "real_to": 1.0,
+    "defl_from": 1.17,
+    "defl_to": 1.17,
+    "est": false
+   },
+   {
+    "q": "2026Q4",
+    "real_from": 0.84,
+    "real_to": 0.84,
+    "defl_from": 1.79,
+    "defl_to": 1.77,
+    "est": true
+   }
+  ]
  }
 }
