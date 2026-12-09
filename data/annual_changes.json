@@ -886,5 +886,71 @@
     "est": true
    }
   ]
+ },
+ "2026-12-09T13:04+09:00": {
+  "at": "2026-12-09T13:04+09:00",
+  "real_from": 3.779,
+  "real_to": 3.835,
+  "nom_from": 24.392,
+  "nom_to": 25.514,
+  "new": [
+   "GDP 발표·개정"
+  ],
+  "items": [
+   {
+    "key": "nom_rel",
+    "label": "명목 GDP 발표·개정",
+    "real": 0.0,
+    "nom": 0.8
+   },
+   {
+    "key": "gdp_rel",
+    "label": "실질 GDP 발표·개정",
+    "real": 0.05,
+    "nom": 0.05
+   },
+   {
+    "key": "_dmodel",
+    "label": "디플레이터 식 재추정",
+    "real": 0.0,
+    "nom": 0.025
+   },
+   {
+    "key": "_model",
+    "label": "모형 재추정(실질)",
+    "real": 0.004,
+    "nom": 0.004
+   },
+   {
+    "key": "d_px",
+    "label": "수출물가(원화)",
+    "real": 0.0,
+    "nom": -0.003
+   },
+   {
+    "key": "interp",
+    "label": "기타(보간·연쇄 근사)",
+    "real": 0.002,
+    "nom": 0.245
+   }
+  ],
+  "quarters": [
+   {
+    "q": "2026Q3",
+    "real_from": 1.0,
+    "real_to": 1.1,
+    "defl_from": 1.17,
+    "defl_to": 2.77,
+    "est": false
+   },
+   {
+    "q": "2026Q4",
+    "real_from": 0.84,
+    "real_to": 0.85,
+    "defl_from": 1.71,
+    "defl_to": 1.8,
+    "est": true
+   }
+  ]
  }
 }
