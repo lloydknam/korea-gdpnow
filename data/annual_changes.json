@@ -1074,5 +1074,37 @@
     "est": true
    }
   ]
+ },
+ "2026-12-18T13:27+09:00": {
+  "at": "2026-12-18T13:27+09:00",
+  "real_from": 3.85,
+  "real_to": 3.85,
+  "nom_from": 25.353,
+  "nom_to": 25.36,
+  "new": [],
+  "items": [
+   {
+    "key": "d_px",
+    "label": "수출물가(원화)",
+    "real": 0.0,
+    "nom": 0.005
+   },
+   {
+    "key": "interp",
+    "label": "기타(보간·연쇄 근사)",
+    "real": 0.0,
+    "nom": 0.002
+   }
+  ],
+  "quarters": [
+   {
+    "q": "2026Q4",
+    "real_from": 0.91,
+    "real_to": 0.91,
+    "defl_from": 1.25,
+    "defl_to": 1.27,
+    "est": true
+   }
+  ]
  }
 }
